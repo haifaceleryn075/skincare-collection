@@ -1,0 +1,78 @@
+body {
+  background-color: #fdf6ec; /* soft cream */
+}
+
+.navbar {
+  background: linear-gradient(90deg, #f5d7af, #f7c59f);
+}
+
+.navbar-brand {
+  font-weight: bold;
+  color: #5c3d2e !important;
+}
+
+.card {
+  border-radius: 15px;
+  transition: transform 0.2s;
+  background-color: #fffdf7;
+  border: 1px solid #e6d5b8;
+}
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 10px; /* kasih jarak bawah */
+  color: #5c3d2e;      /* biar matching sama tema */
+}
+
+.product-info {
+  display: grid;
+  grid-template-columns: 100px 1fr; /* kolom label 100px, kolom isi fleksibel */
+  gap: 5px 10px; /* jarak antar kolom dan baris */
+  margin-bottom: 10px;
+}
+
+.product-info b {
+  font-weight: 600;
+  color: #5c3d2e;
+}
+
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.card .btn {
+  width: 100%;          /* biar semua tombol lebarnya sama */
+  border-radius: 8px;   /* biar rapi */
+  margin-bottom: 8px;   /* kasih jarak antar tombol */
+  padding: 10px;        /* biar ukurannya konsisten */
+  font-weight: bold;    /* biar teks lebih jelas */
+}
+
+.card .btn:last-child {
+  margin-bottom: 0;     /* hapus jarak di bawah tombol terakhir */
+}
+
+.btn-primary {
+  background: #d4a373;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #b07c4f;
+}
+
+.btn-success {
+  background: #8fb996;
+  border: none;
+}
+
+.btn-success:hover {
+  background: #6d9773;
+}
+
+.form-control, .form-select {
+  border-radius: 10px;
+}

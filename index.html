@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koleksi Skincare</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg shadow-sm mb-4">
+    <div class="container">
+    <a class="navbar-brand" href="#" 
+      style="font-family: 'Poppins', sans-serif; font-size: 1.8rem; font-weight: 700; color: #4b2e2e; text-decoration: none;">
+  ✨ Koleksi Skincare ✨
+</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <!-- Alert -->
+    <div id="alert" class="alert d-none"></div>
+
+    <!-- Header + Tombol Tambah -->
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-3 gap-2">
+      <h3 class="fw-bold">Daftar Produk</h3>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalForm">
+        + Tambah Produk
+      </button>
+    </div>
+
+    <div class="row mb-4">
+  <div class="col-md-6">
+    <input type="text" id="searchInput" class="form-control" placeholder="Cari produk skincare...">
+  </div>
+  <div class="col-md-6">
+    <select id="filterKategori" class="form-select">
+      <option value="all">Semua Kategori</option>
+      <option value="Sheetmask">Sheetmask</option>
+      <option value="Serum">Serum</option>
+      <option value="Cushion">Cushion</option>
+    </select>
+  </div>
+</div>
+
+
+    <!-- Gallery -->
+    <div id="gallery" class="row g-4"></div>
+  </div>
+
+  <!-- Modal Form -->
+  <div class="modal fade" id="modalForm" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content rounded-4 shadow">
+        <div class="modal-header bg-light">
+          <h5 id="modalTitle" class="modal-title fw-bold">Tambah Produk</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form id="formSkincare">
+            <input type="hidden" name="id" id="id">
+            <div class="mb-3">
+              <label class="form-label">Nama Produk</label>
+              <input type="text" name="nama_produk" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Brand</label>
+              <input type="text" name="brand" class="form-control">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Harga (Rp)</label>
+              <input type="number" name="harga" class="form-control">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Kategori</label>
+              <input type="text" name="kategori" class="form-control">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Tanggal Beli</label>
+              <input type="date" name="tanggal_beli" class="form-control">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Kondisi</label>
+              <input type="text" name="kondisi" class="form-control">
+            </div>
+            <div class="text-end">
+              <button type="submit" class="btn btn-success">💾 Simpan</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Script Supabase -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>
